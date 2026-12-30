@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://blty54yxppkuv"]
+
+[ext_resource type="Texture2D" uid="uid://b8gc63ksj45bq" path="res://icon.svg" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://bxedys5qimn2b" path="res://player.gd" id="1_e2o6t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e2o6t"]
+size = Vector2(101, 90)
+metadata/_yhde_id = "3768c451-665d-42af-9f6c-8f8a7f5b4e6a"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_feb5d"]
+metadata/_yhde_id = "a52e63b2-37d4-46fc-8b90-c29ba33cae14"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fc0e3"]
+size = Vector2(1183, 135)
+metadata/_yhde_id = "ebda1d49-a018-47a0-b41b-26b4f453deda"
+
+[node name="Node2D" type="Node2D" unique_id=1592408620]
+metadata/_yhde_id = "fe20d7ba-f8d4-54f9-ad55-9241fc606886"
+metadata/_tc_uuid = "9175673229735187918"
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=1591121966]
+script = ExtResource("1_e2o6t")
+metadata/_yhde_id = "2ea342da-ba22-40a8-9089-e5c9f1681f8a"
+metadata/_tc_uuid = "3922622821726567796"
+
+[node name="Icon" type="Sprite2D" parent="player" unique_id=633399217]
+position = Vector2(522.5, 380.5)
+scale = Vector2(0.8203123, 0.7109375)
+texture = ExtResource("1_80nbo")
+metadata/_yhde_id = "35d4fd39-6b82-4601-b641-b48973a1e815"
+metadata/_tc_uuid = "6842815631296571489"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1897430634]
+position = Vector2(523, 376)
+shape = SubResource("RectangleShape2D_e2o6t")
+metadata/_yhde_id = "173fee32-e38d-44a2-9fb1-1598af142967"
+metadata/_tc_uuid = "7423403830259585103"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1081281140]
+sprite_frames = SubResource("SpriteFrames_feb5d")
+metadata/_yhde_id = "ded308c1-6fd2-4808-b76c-9d5eaf393784"
+metadata/_tc_uuid = "8137934869098016962"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1548561030]
+metadata/_yhde_id = "47d7a049-b046-4cd4-ab67-37934fb433cd"
+metadata/_tc_uuid = "1188462872554667955"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=441522015]
+position = Vector2(579, 645)
+shape = SubResource("RectangleShape2D_fc0e3")
+metadata/_yhde_id = "d90f3c82-498b-4d88-a6f1-319a076049bb"
+metadata/_tc_uuid = "5314134767146137898"
